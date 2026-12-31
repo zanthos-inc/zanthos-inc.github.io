@@ -340,6 +340,88 @@ textarea:focus-visible {
 
 .cite::before { content: "↳ "; color: var(--green); }
 
+.cite a { color: inherit; }
+
+.cite a:hover { color: var(--blue); }
+
+/* ---------- passive vs active comparison ---------- */
+
+.compare {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    background: var(--surface);
+    color: var(--ink);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    overflow: hidden;
+    font-size: 0.95rem;
+}
+
+.compare th,
+.compare td {
+    padding: 0.95rem 1.25rem;
+    text-align: left;
+    vertical-align: top;
+    width: 36%;
+}
+
+.compare tr > :first-child { width: 28%; }
+
+.compare tbody th { font-family: var(--font-display); font-weight: 600; }
+
+.compare tbody th,
+.compare tbody td { border-top: 1px solid var(--line); }
+
+.compare thead th {
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    color: var(--muted);
+}
+
+.compare td[data-label="Passive"] { color: var(--muted); }
+
+.compare td[data-label="Active"] { font-weight: 600; }
+
+@media (max-width: 640px) {
+    .compare thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+
+    .compare,
+    .compare tbody,
+    .compare tr { display: block; }
+
+    .compare tbody tr { padding: 1rem 1.25rem; border-top: 1px solid var(--line); }
+
+    .compare tbody tr:first-child { border-top: 0; }
+
+    .compare tbody th,
+    .compare tbody td,
+    .compare tr > :first-child { display: block; width: auto; padding: 0.2rem 0; border: 0; }
+
+    .compare td::before {
+        content: attr(data-label) ": ";
+        font-family: var(--font-mono);
+        font-size: 0.75rem;
+        font-weight: 500;
+        color: var(--blue);
+    }
+}
+
+/* ---------- homepage AI security section ---------- */
+
+.band-security { background: var(--ink-2); color: #eaf2f7; }
+
+.band-security .eyebrow { color: #8fc9f2; }
+
+.band-security .sub { color: #9fb6c4; }
+
+.band-security .stat-card { color: var(--ink); }
+
+.band-security .compare { margin: 1.25rem 0 2rem; }
+
 /* ---------- service cards ---------- */
 
 .card-grid {

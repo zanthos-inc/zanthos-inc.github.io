@@ -3,7 +3,7 @@
     <head>
         <meta charset="utf-8">
         <title>zanthos Inc. | AI Consulting, RAG Pipelines, LLM Integration</title>
-        <meta name="description" content="zanthos Inc. - Expert AI consulting specializing in RAG pipelines, LLM integration, AI chatbots, inference systems, and enterprise AI solutions. Anthropic, OpenAI, xAI API integration experts.">
+        <meta name="description" content="zanthos Inc. - Expert AI consulting specializing in RAG pipelines, LLM integration, AI chatbots, inference systems, AI security, and enterprise AI solutions. Anthropic, OpenAI, xAI API integration experts.">
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <link rel="canonical" href="https://zanthos.com/">
         <meta property="og:type" content="website">
@@ -41,7 +41,9 @@
                 "document processing automation",
                 "AI data analytics",
                 "vector search",
-                "AI infrastructure"
+                "AI infrastructure",
+                "AI security",
+                "AI agent security"
             ],
             "founder": [
                 {
@@ -68,8 +70,6 @@
         <link rel="stylesheet" type="text/css" href="css/default.css">
     </head>
     <body>
-        <!-- TODO: create a Google Calendar appointment schedule (Google Calendar -> Create -> Appointment schedule),
-             copy its booking-page link, and search-replace REPLACE_WITH_YOUR_SCHEDULE_ID across the site. -->
         <header class="site-head">
             <div class="wrap">
                 <a class="brand" href="/"><img src="images/logo.png" alt="zanthos" width="118" height="27"></a>
@@ -78,9 +78,10 @@
                 </button>
                 <nav id="nav" class="site-nav">
                     <a href="#services">Services</a>
+                    <a href="#security">AI Security</a>
                     <a href="#people">People</a>
                     <a href="#contact">Contact</a>
-                    <a class="btn-cta" href="https://calendar.google.com/calendar/appointments/schedules/REPLACE_WITH_YOUR_SCHEDULE_ID" target="_blank" rel="noopener">Book a consult</a>
+                    <a class="btn-cta" href="https://calendar.app.google/VEgLCTMSgY65QaEm6" target="_blank" rel="noopener">Book a consult</a>
                 </nav>
             </div>
         </header>
@@ -97,7 +98,7 @@
                             automation, document workflows, and accurate answers from your own data.
                         </p>
                         <div class="actions">
-                            <a class="btn-cta" href="https://calendar.google.com/calendar/appointments/schedules/REPLACE_WITH_YOUR_SCHEDULE_ID" target="_blank" rel="noopener">Book a free 30-minute consult</a>
+                            <a class="btn-cta" href="https://calendar.app.google/VEgLCTMSgY65QaEm6" target="_blank" rel="noopener">Book a free 30-minute consult</a>
                             <a class="btn-ghost" href="#services">See what we build</a>
                         </div>
                         <p class="hero-anchor">Boston, Massachusetts &middot; est. by two senior engineers &middot; contact@zanthos.com</p>
@@ -167,6 +168,45 @@
                 </div>
             </section>
 
+            <section class="section band-security" id="security">
+                <div class="wrap">
+                    <p class="eyebrow">AI security</p>
+                    <h2>Once AI gets in, it finds its own way around.</h2>
+                    <p class="sub">It maps your network, collects passwords, and spreads, while passive security tools log the problem and wait for someone to respond. We help you contain an attack, trace what it touched, and close the doors it opened.</p>
+                    <div class="stat-row">
+                        <div class="stat-card">
+                            <span class="num">1.4 sec</span>
+                            <p>median gap between commands after an AI agent took over, in a subset of break-ins studied. For the humans before it: 23.9 seconds.</p>
+                            <span class="cite"><a href="https://unit42.paloaltonetworks.com/autonomous-ai-agent-threat-campaigns/" target="_blank" rel="noopener">Palo Alto Networks Unit 42, November 2026</a></span>
+                        </div>
+                        <div class="stat-card">
+                            <span class="num">&lt;10 hrs</span>
+                            <p>for an attacker using AI agents to do what would normally take weeks: map the network, collect passwords, and take over root accounts.</p>
+                            <span class="cite"><a href="https://unit42.paloaltonetworks.com/ai-assisted-cyber-attack-inside-a-unit-42-investigation/" target="_blank" rel="noopener">Palo Alto Networks Unit 42, September 2026</a></span>
+                        </div>
+                        <div class="stat-card">
+                            <span class="num">29 min</span>
+                            <p>average time for a criminal intruder to move from the first compromised machine to another in 2025.</p>
+                            <span class="cite"><a href="https://www.crowdstrike.com/en-us/blog/crowdstrike-2026-global-threat-report-findings/" target="_blank" rel="noopener">CrowdStrike, 2026 Global Threat Report</a></span>
+                        </div>
+                    </div>
+                    <table class="compare">
+                        <thead>
+                            <tr><th scope="col">Control</th><th scope="col">Passive</th><th scope="col">Active</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><th scope="row">Suspicious activity</th><td data-label="Passive">Sends an alert and waits for someone</td><td data-label="Active">Blocks it and isolates the machine</td></tr>
+                            <tr><th scope="row">Stolen passwords</th><td data-label="Passive">One login opens many systems</td><td data-label="Active">Least privilege and phishing-resistant MFA limit the reach</td></tr>
+                            <tr><th scope="row">Logs</th><td data-label="Passive">Left on each machine until they expire</td><td data-label="Active">Copied somewhere protected and kept long enough to investigate</td></tr>
+                            <tr><th scope="row">After an attack</th><td data-label="Passive">Clean the machine that raised the alert</td><td data-label="Active">Trace every account, key, and system touched, then close them all</td></tr>
+                        </tbody>
+                    </table>
+                    <div class="actions">
+                        <a class="btn-cta" href="services/ai-security.html">See how we contain and trace AI attacks</a>
+                    </div>
+                </div>
+            </section>
+
             <section class="section tinted" id="people">
                 <div class="wrap">
                     <p class="eyebrow">People</p>
@@ -195,7 +235,7 @@
                         <span class="marker" aria-hidden="true"></span>
                         <h2>Tell us what you're trying to automate.</h2>
                         <p class="sub">Grab time directly on our calendar, or send a note — we enjoy difficult questions and reply promptly.</p>
-                        <a class="btn-cta" href="https://calendar.google.com/calendar/appointments/schedules/REPLACE_WITH_YOUR_SCHEDULE_ID" target="_blank" rel="noopener">Book a free 30-minute consult</a>
+                        <a class="btn-cta" href="https://calendar.app.google/VEgLCTMSgY65QaEm6" target="_blank" rel="noopener">Book a free 30-minute consult</a>
                         <p class="hero-anchor">zanthos Inc. &middot; Boston, Massachusetts<br>contact@zanthos.com</p>
                     </div>
                     <!-- Fully static contact form: submitting opens the visitor's email app with a
@@ -239,13 +279,14 @@
                             <li><a href="services/document-workflow-automation.html">Document &amp; Workflow Automation</a></li>
                             <li><a href="services/ai-data-analytics.html">AI Data Analytics</a></li>
                             <li><a href="services/rag-knowledge-systems.html">RAG &amp; Knowledge Systems</a></li>
+                            <li><a href="services/ai-security.html">AI Security</a></li>
                         </ul>
                     </div>
                     <div>
                         <h4>Contact</h4>
                         <ul>
                             <li><a href="mailto:contact@zanthos.com">contact@zanthos.com</a></li>
-                            <li><a href="https://calendar.google.com/calendar/appointments/schedules/REPLACE_WITH_YOUR_SCHEDULE_ID" target="_blank" rel="noopener">Book a consult</a></li>
+                            <li><a href="https://calendar.app.google/VEgLCTMSgY65QaEm6" target="_blank" rel="noopener">Book a consult</a></li>
                             <li>Boston, Massachusetts</li>
                         </ul>
                     </div>
